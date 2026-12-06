@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trips | Exciting Expeditions White Water Rafting</title>
+<meta name="description" content="Explore Exciting Expeditions rafting trips. Choose Half Day Adventure, Big Mallard family trip, or Wild River thrill trip.">
+<meta name="author" content="Matthew Ajere">
+<link rel="stylesheet" href="styles/rafting.css">
+</head>
+<body>
+<header>
+<img src="images/logo.png" alt="Exciting Expeditions logo" width="120">
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="trips.html">Trips</a>
+<a href="contact.html">Contact Us</a>
+</nav>
+</header>
+<main>
+<h1>Our Rafting Trips</h1>
+<section class="cta">
+<h2>Have Questions About a Trip?</h2>
+<p>Talk to our team and we will help you choose the best trip.</p>
+<a href="contact.html">Contact Us</a>
+</section>
+<section class="trips-grid">
+<article>
+<img src="images/rafting-2.jpg" alt="Family rafting on calm river">
+<h2>Half Day Adventure</h2>
+<p>Perfect for beginners and families. Enjoy gentle rapids, beautiful scenery, and a fun introduction to rafting. No experience needed.</p>
+<p><strong>Length:</strong> 4 hours | <strong>Price:</strong> $85</p>
+</article>
+<article>
+<img src="images/rafting-3.jpg" alt="Group rafting on Big Mallard river">
+<h2>Big Mallard Family Trip</h2>
+<p>Our most popular family trip. Calm sections for kids, small rapids for excitement, and time to swim and relax together.</p>
+<p><strong>Length:</strong> Full Day | <strong>Price:</strong> $140</p>
+</article>
+<article>
+<img src="images/rafting-4.jpg" alt="Rafters riding big wild rapids">
+<h2>Wild River Thrill Trip</h2>
+<p>For thrill seekers. Big rapids, fast water, and non-stop action with our most experienced guides. Ages 16 and older.</p>
+<p><strong>Length:</strong> Full Day | <strong>Price:</strong> $180</p>
+</article>
+</section>
+<section class="trips-table">
+<h2>Compare All Trips</h2>
+<table>
+<thead>
+<tr><th>Trip Name</th><th>Length</th><th>Difficulty</th><th>Price</th><th>Best For</th></tr>
+</thead>
+<tbody>
+<tr><td>Half Day Adventure</td><td>4 Hours</td><td>Easy</td><td>$85</td><td>Beginners / Families</td></tr>
+<tr><td>Big Mallard Family Trip</td><td>Full Day</td><td>Easy to Medium</td><td>$140</td><td>Families / Groups</td></tr>
+<tr><td>Wild River Thrill Trip</td><td>Full Day</td><td>Hard</td><td>$180</td><td>Thrill Seekers</td></tr>
+</tbody>
+</table>
+</section>
+</main>
+<footer>
+<p>©2026 🌊 Exciting Expeditions 🌊 Matthew Ajere</p>
+<nav class="socialmedia">
+<a href="https://facebook.com"><img src="images/facebook.png" alt="Facebook" width="32"></a>
+<a href="https://x.com"><img src="images/x-logo.png" alt="X" width="32"></a>
+<a href="https://instagram.com"><img src="images/instagram.png" alt="Instagram" width="32"></a>
+</nav>
+</footer>
+</body>
+</html>
