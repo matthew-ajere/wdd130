@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | Exciting Expeditions White Water Rafting</title>
+<meta name="description" content="Home page for Exciting Expeditions. Enjoy safe, fun white water rafting trips for families, beginners and thrill seekers.">
+<meta name="author" content="Matthew Ajere">
+<link rel="stylesheet" href="styles/rafting.css">
+</head>
+<body>
+<header>
+<img src="images/logo.png" alt="Exciting Expeditions logo" width="120">
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="trips.html">Trips</a>
+<a href="contact.html">Contact Us</a>
+</nav>
+</header>
+<main>
+<div class="hero">
+<img src="images/hero.jpg" alt="Rafting group riding rapids">
+<h1>Have An Adventure</h1>
+</div>
+<section class="newsletter">
+<h2>Sign Up for Our Newsletter</h2>
+<p>Get trip news, safety tips and special offers.</p>
+<form action="#" method="post">
+<label for="fullname">Full Name:</label>
+<input type="text" id="fullname" name="fullname" required>
+<label for="email">Email Address:</label>
+<input type="email" id="email" name="email" required>
+<button type="submit">Join the Adventure</button>
+</form>
+</section>
+<section class="cta">
+<h2>Ready for the River?</h2>
+<p>Choose your trip and join us on the water.</p>
+<a href="trips.html">View Our Trips</a>
+</section>
+<section class="home-grid">
+<div>
+<img src="images/rafting-1.jpg" alt="Happy rafters paddling together">
+<h3>Fun for Everyone</h3>
+<p>At Exciting Expeditions, our purpose is to give everyone an unforgettable adventure on the river. We believe in teamwork, safety, and fun for all ages.</p>
+</div>
+<div>
+<img src="images/happy-client.jpg" alt="Happy client after rafting trip">
+<h3>Safe and Guided</h3>
+<p>Our trained guides, quality gear, and clear safety briefings help beginners feel confident and thrill seekers feel challenged on every trip.</p>
+</div>
+</section>
+</main>
+<footer>
+<p>©2026 🌊 Exciting Expeditions 🌊 Matthew Ajere</p>
+<nav class="socialmedia">
+<a href="https://facebook.com"><img src="images/facebook.png" alt="Facebook" width="32"></a>
+<a href="https://x.com"><img src="images/x-logo.png" alt="X" width="32"></a>
+<a href="https://instagram.com"><img src="images/instagram.png" alt="Instagram" width="32"></a>
+</nav>
+</footer>
+</body>
+</html>
